@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>Ciencias de la Computación</title>
+<desc>Algoritmos y estructuras de datos. Aprendizaje interactivo y experimentación</desc>
+<rect x="1" y="1" width="398" height="218" rx="12" fill="#0D1117" stroke="#38546D"/>
+<path d="M20 12 V208" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M60 12 V208" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M100 12 V208" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M140 12 V208" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M180 12 V208" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M220 12 V208" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M260 12 V208" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M300 12 V208" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M340 12 V208" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M380 12 V208" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M12 20 H388" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M12 60 H388" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M12 100 H388" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M12 140 H388" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<path d="M12 180 H388" stroke="#243648" stroke-width=".5" opacity=".5"/>
+<rect x="20" y="20" width="48" height="48" rx="9" fill="#142334" stroke="#38546D"/>
+<text x="44" y="50" fill="#58B8F5" font-size="17" font-weight="bold" text-anchor="middle" letter-spacing="0">01</text>
+<text x="380" y="31" fill="#58B8F5" font-size="10" font-weight="normal" text-anchor="end" letter-spacing="1">YJR LABS / 01</text>
+<text x="380" y="49" fill="#9CAFC2" font-size="9" font-weight="normal" text-anchor="end" letter-spacing="0">PORTAFOLIO PREVISTO</text>
+<text x="20" y="99" fill="#F0F6FC" font-size="21" font-weight="bold" text-anchor="start" letter-spacing="0">Ciencias de la Computación</text>
+<text x="20" y="125" fill="#9CAFC2" font-size="12" font-weight="normal" text-anchor="start" letter-spacing="0">Algoritmos y estructuras de datos</text>
+<text x="20" y="144" fill="#9CAFC2" font-size="12" font-weight="normal" text-anchor="start" letter-spacing="0">Aprendizaje interactivo y experimentación</text>
+<path d="M20 166 H380" stroke="#38546D" stroke-width=".8"/>
+<text x="20" y="190" fill="#58B8F5" font-size="11" font-weight="normal" text-anchor="start" letter-spacing="0">Java / Python / TypeScript</text>
+</svg>

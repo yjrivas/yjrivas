@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="800" height="480" viewBox="0 0 800 480">
+
+        <title>A journey beyond code</title>
+        <desc>PROFESSIONAL EVOLUTION</desc>
+
+        <rect width="800" height="480" rx="12"
+            fill="#0D1117"/>
+
+        <g font-family="Arial, Helvetica, sans-serif">
+
+            <text x="35" y="35" font-size="11"
+                letter-spacing="3" fill="#58B8F5">
+                YJR / PROFESSIONAL EVOLUTION
+            </text>
+
+            <text x="35" y="72" font-size="28"
+                font-weight="bold" fill="#F0F6FC">
+                A journey beyond code
+            </text>
+
+            <line x1="60" y1="120" x2="60" y2="408"
+                stroke="#58B8F5" stroke-width="1.5"/>
+
+
+        <circle cx="60" cy="120" r="17"
+            fill="#142334" stroke="#58B8F5"/>
+
+        <text x="60" y="124" font-size="11"
+            text-anchor="middle" fill="#58B8F5">
+            01
+        </text>
+
+        <text x="98" y="117" font-size="19"
+            font-weight="bold" fill="#F0F6FC">
+            Hospitality &amp; Tourism
+        </text>
+
+        <text x="98" y="140" font-size="14"
+            fill="#9CAFC2">
+            Waiter · Bartender · Hospitality · Tourism
+        </text>
+
+            <line x1="98" y1="158"
+                x2="765" y2="158"
+                stroke="#243648"/>
+
+        <circle cx="60" cy="192" r="17"
+            fill="#142334" stroke="#58B8F5"/>
+
+        <text x="60" y="196" font-size="11"
+            text-anchor="middle" fill="#58B8F5">
+            02
+        </text>
+
+        <text x="98" y="189" font-size="19"
+            font-weight="bold" fill="#F0F6FC">
+            Management &amp; Business Operations
+        </text>
+
+        <text x="98" y="212" font-size="14"
+            fill="#9CAFC2">
+            Quality · Food services · Concessions · Projects
+        </text>
+
+            <line x1="98" y1="230"
+                x2="765" y2="230"
+                stroke="#243648"/>
+
+        <circle cx="60" cy="264" r="17"
+            fill="#142334" stroke="#58B8F5"/>
+
+        <text x="60" y="268" font-size="11"
+            text-anchor="middle" fill="#58B8F5">
+            03
+        </text>
+
+        <text x="98" y="261" font-size="19"
+            font-weight="bold" fill="#F0F6FC">
+            Writing &amp; Professional Reinvention
+        </text>
+
+        <text x="98" y="284" font-size="14"
+            fill="#9CAFC2">
+            Ghostwriting · Digital content · Self-directed learning
+        </text>
+
+            <line x1="98" y1="302"
+                x2="765" y2="302"
+                stroke="#243648"/>
+
+        <circle cx="60" cy="336" r="17"
+            fill="#142334" stroke="#58B8F5"/>
+
+        <text x="60" y="340" font-size="11"
+            text-anchor="middle" fill="#58B8F5">
+            04
+        </text>
+
+        <text x="98" y="333" font-size="19"
+            font-weight="bold" fill="#F0F6FC">
+            Quality Engineering &amp; DevOps
+        </text>
+
+        <text x="98" y="356" font-size="14"
+            fill="#9CAFC2">
+            Software · Automation · Infrastructure · Security
+        </text>
+
+            <line x1="98" y1="374"
+                x2="765" y2="374"
+                stroke="#243648"/>
+
+        <circle cx="60" cy="408" r="17"
+            fill="#142334" stroke="#58B8F5"/>
+
+        <text x="60" y="412" font-size="11"
+            text-anchor="middle" fill="#58B8F5">
+            05
+        </text>
+
+        <text x="98" y="405" font-size="19"
+            font-weight="bold" fill="#F0F6FC">
+            Computer Science &amp; Education
+        </text>
+
+        <text x="98" y="428" font-size="14"
+            fill="#9CAFC2">
+            Computer Science · Engineering · University teaching
+        </text>
+
+
+            <text x="400" y="460" font-size="11"
+                text-anchor="middle" letter-spacing="3"
+                fill="#9CAFC2">
+                KNOWLEDGE / BALANCE / EVOLUTION
+            </text>
+        </g>
+    </svg>
